@@ -1,6 +1,3 @@
-/* Part 4 - Simple Web Client - hbnb - Client-side scripts */
-
-// Use same origin so Part 4 server (server.py) can proxy to Part 3 – avoids CORS
 const API_BASE_URL = '';
 
 function setTokenCookie(token) {
