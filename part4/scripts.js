@@ -131,7 +131,7 @@ function attachPriceFilter() {
 
 function _onPriceFilterChange(event) {
     const value = event.target.value;
-    const maxPrice = value === '' ? '' : parseFloat(value);
+    const maxPrice = (value === '' || value === 'all') ? '' : parseFloat(value);
     applyPriceFilter(maxPrice);
 }
 
